@@ -58,4 +58,4 @@ A completely minimal, clean, and practical Task Manager app, built with a comple
 - Complete CRUD implementation (Create, Read, Update, Delete flags).
 - Proper API validation checks with unified JSON response objects structure wrapped with `{success:` true/false`}` payload format.
 - Graceful error tracking and rendering in the UI.
-- No flashy UI, heavily readable simple interface intended for assignment submissions.
+- No flashy UI, heavily readable simple interface intended for assignment submissions
